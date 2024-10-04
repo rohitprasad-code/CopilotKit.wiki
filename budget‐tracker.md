@@ -6,7 +6,7 @@ The Budget Tracker helps users to keep track of their financial activities, incl
 
 ## Name of Issue/Topic
 
-Budget Management (Hacktoberfest Demo)
+Budget Tracker (Hacktoberfest Demo)
 
 ## Technologies Being Used
 
